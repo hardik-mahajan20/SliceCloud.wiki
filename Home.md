@@ -1,1 +1,1 @@
-This is home page.
+# SliceCloud – Project Wiki & Technical Documentation
